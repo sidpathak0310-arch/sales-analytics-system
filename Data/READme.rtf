@@ -1,0 +1,84 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2867
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;\f1\fswiss\fcharset0 Helvetica-Bold;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww15240\viewh8400\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs28 \cf0 MODULE 3 : PYTHON PROGRAMMING ASSIGNMENT: SALES ANALYTICS SYSTEM
+\fs24 \
+\
+* 
+\f1\b Sales Data Cleaning & Validation Project (Python ,Pandas, Numpy)
+\f0\b0 \
+\
+\
+* Project Overview\
+\
+     This project demonstrates how to **clean, validate, and persist messy transactional sales data** using **Python, Pandas, Numpy**.\
+\
+The dataset contains:\
+- Invalid transactions\
+- Missing values\
+- Incorrect formats\
+- Negative and zero values\
+- Inconsistent identifiers\
+\
+The goal is to **apply strict business rules**, remove invalid records, and generate a **clean dataset** ready for analysis.\
+\
+\
+ 
+\f1\b Dataset Description
+\f0\b0 \
+\
+**File name:** `sales_data.txt`  \
+\
+
+\f1\b Columns:
+\f0\b0 \
+| Column Name | Description |\
+| TransactionID | Unique transaction identifier |\
+| Date | Transaction date |\
+| ProductID | Product identifier |\
+| ProductName | Product name |\
+| Quantity | Quantity sold |\
+| UnitPrice | Price per unit |\
+| CustomerID | Customer identifier |\
+| Region | Sales region |\
+\
+\
+\
+*
+\f1\b  Data Validation Rules
+\f0\b0 \
+\
+A record is considered 
+\f1\b INVALID
+\f0\b0  if any of the following conditions apply:\
+\
+- TransactionID does not start with `T`\
+- Quantity \uc0\u8804  0\
+- UnitPrice \uc0\u8804  0\
+- CustomerID is missing\
+- Region is missing\
+Expected invalid -> 10 records\
+\
+A record is CLEANED but KEPT if:\
+- ProductName contains commas (commas removed)\
+- Quantity or UnitPrice contains commas (converted to numbers)\
+- Empty line -> skip \
+Expected valid record after cleaning -> 70 records\
+\
+\
+
+\f1\b  Tools & Technologies Used
+\f0\b0 \
+\
+- Python 3.14\
+- Pandas\
+- NumPy\
+- VS Code\
+\
+\
+\
+}
